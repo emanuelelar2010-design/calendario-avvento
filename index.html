@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Calendario dell'Avvento</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="hero">
+    <p class="subtitle">1 — 25 Dicembre</p>
+    <h1>Calendario dell'Avvento</h1>
+    <p class="intro">Ogni giorno un ricordo, una lettera e un piccolo pensiero per te.</p>
+  </header>
+
+  <main class="container">
+    <div id="calendar-grid" class="calendar-grid"></div>
+  </main>
+
+  <div id="day-modal" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-backdrop" id="modal-backdrop"></div>
+    <div class="modal-content">
+      <button id="close-modal" class="close-btn" aria-label="Chiudi">&times;</button>
+      <div class="modal-badge" id="modal-day-badge">1 Dicembre</div>
+      <h2 id="modal-title" class="modal-title">Titolo</h2>
+
+      <div id="modal-media" class="modal-media"></div>
+
+      <div class="letter-box">
+        <p id="modal-letter"></p>
+      </div>
+
+      <div id="modal-coupon-wrapper" class="coupon-box">
+        <span class="coupon-label">🎟️ Il tuo buono di oggi</span>
+        <p id="modal-coupon" class="coupon-text"></p>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast hidden"></div>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
