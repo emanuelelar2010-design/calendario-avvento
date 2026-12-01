@@ -1,7 +1,7 @@
 const ADVENT_DAYS = {
   1: {
     title: "Giorno 1 — Si parte!",
-    letter: "Scrivi qui la lettera del 1 dicembre.\n\nPuoi andare a capo usando \\n\\n.",
+    letter: "Ventiquattro giorni per romperti le scatole anche appena ti svegli e per ricordarti di quanto sei speciale",
     coupon: "Buono per una colazione insieme ☕",
     photos: [
       "media/1.jpg"
