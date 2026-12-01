@@ -33,6 +33,16 @@ function showToast(message) {
   }, 2600);
 }
 
+function extractDriveFileId(input) {
+  if (!input) return "";
+  const trimmed = input.trim();
+  const match = trimmed.match(/\/d\/([a-zA-Z0-9_-]+)/);
+  if (match) return match[1];
+  const idParam = trimmed.match(/[?&]id=([a-zA-Z0-9_-]+)/);
+  if (idParam) return idParam[1];
+  return trimmed;
+}
+
 function getDayContent(dayNum) {
   const custom = ADVENT_DAYS[dayNum] || {};
   return {
@@ -40,6 +50,8 @@ function getDayContent(dayNum) {
     title: custom.title || `Giorno ${dayNum}`,
     letter: custom.letter || "Lettera in preparazione...",
     coupon: custom.coupon || "",
+    photos: Array.isArray(custom.photos) ? custom.photos : [],
+    driveVideo: custom.driveVideo || "",
     videoPath: `media/${dayNum}.mp4`,
     photoPath: `media/${dayNum}.jpg`
   };
@@ -106,7 +118,21 @@ function openDayModal(data, cardElement) {
   const mediaContainer = document.getElementById("modal-media");
   mediaContainer.innerHTML = "";
 
-  // Carica media/N.mp4 solo se esiste nel repository
+  // 1. Video da Google Drive (se presente driveVideo)
+  const driveId = extractDriveFileId(data.driveVideo);
+  if (driveId) {
+    const iframeEl = document.createElement("iframe");
+    iframeEl.src = `https://drive.google.com/file/d/${driveId}/preview`;
+    iframeEl.allow = "autoplay; fullscreen";
+    iframeEl.allowFullscreen = true;
+    iframeEl.style.width = "100%";
+    iframeEl.style.aspectRatio = "16 / 9";
+    iframeEl.style.border = "0";
+    iframeEl.style.borderRadius = "12px";
+    mediaContainer.appendChild(iframeEl);
+  }
+
+  // 2. Video locale in cartella media/N.mp4 (se presente)
   const videoEl = document.createElement("video");
   videoEl.controls = true;
   videoEl.playsInline = true;
@@ -115,12 +141,16 @@ function openDayModal(data, cardElement) {
   videoEl.onerror = () => videoEl.remove();
   mediaContainer.appendChild(videoEl);
 
-  // Carica media/N.jpg solo se esiste nel repository
-  const imgEl = document.createElement("img");
-  imgEl.alt = `Ricordo del ${data.day} dicembre`;
-  imgEl.src = data.photoPath;
-  imgEl.onerror = () => imgEl.remove();
-  mediaContainer.appendChild(imgEl);
+  // 3. Lista foto in data.photos oppure media/N.jpg
+  const photoList = data.photos.length > 0 ? data.photos : [data.photoPath];
+  photoList.forEach((src, index) => {
+    if (!src || src.trim() === "") return;
+    const imgEl = document.createElement("img");
+    imgEl.alt = `Ricordo ${index + 1} del ${data.day} dicembre`;
+    imgEl.src = src.trim();
+    imgEl.onerror = () => imgEl.remove();
+    mediaContainer.appendChild(imgEl);
+  });
 
   if (!openedDays.includes(data.day)) {
     openedDays.push(data.day);
@@ -134,11 +164,22 @@ function openDayModal(data, cardElement) {
 function closeModal() {
   const activeVideo = modal.querySelector("video");
   if (activeVideo) activeVideo.pause();
+  const activeIframe = modal.querySelector("iframe");
+  if (activeIframe) {
+    // Ricarica l'iframe per interrompere la riproduzione di Drive alla chiusura
+    const currentSrc = activeIframe.src;
+    activeIframe.src = currentSrc;
+  }
   modal.classList.add("hidden");
 }
 
 closeModalBtn.addEventListener("click", closeModal);
 modalBackdrop.addEventListener("click", closeModal);
+document.addEventListener("keydown", (e) => {
+  if (e.key === "Escape") closeModal();
+});
+
+renderCalendar();
 document.addEventListener("keydown", (e) => {
   if (e.key === "Escape") closeModal();
 });
