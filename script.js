@@ -4,7 +4,6 @@ const modalBackdrop = document.getElementById("modal-backdrop");
 const closeModalBtn = document.getElementById("close-modal");
 const toast = document.getElementById("toast");
 
-// Aggiungi ?preview=1 all'URL per testare tutte le caselle
 const urlParams = new URLSearchParams(window.location.search);
 const isPreviewMode = urlParams.get("preview") === "1";
 
@@ -12,7 +11,7 @@ function getUnlockedMaxDay() {
   if (isPreviewMode) return 25;
 
   const now = new Date();
-  const month = now.getMonth(); // Dicembre = 11
+  const month = now.getMonth();
   const date = now.getDate();
 
   if (month === 11) {
@@ -22,9 +21,15 @@ function getUnlockedMaxDay() {
 }
 
 const maxUnlockedDay = getUnlockedMaxDay();
-const openedDays = JSON.parse(localStorage.getItem("openedAdventDays") || "[]");
+let openedDays = [];
+try {
+  openedDays = JSON.parse(localStorage.getItem("openedAdventDays") || "[]");
+} catch (e) {
+  openedDays = [];
+}
 
 function showToast(message) {
+  if (!toast) return;
   toast.textContent = message;
   toast.classList.remove("hidden");
   clearTimeout(window.toastTimer);
@@ -35,7 +40,7 @@ function showToast(message) {
 
 function extractDriveFileId(input) {
   if (!input) return "";
-  const trimmed = input.trim();
+  const trimmed = String(input).trim();
   const match = trimmed.match(/\/d\/([a-zA-Z0-9_-]+)/);
   if (match) return match[1];
   const idParam = trimmed.match(/[?&]id=([a-zA-Z0-9_-]+)/);
@@ -44,7 +49,8 @@ function extractDriveFileId(input) {
 }
 
 function getDayContent(dayNum) {
-  const custom = ADVENT_DAYS[dayNum] || {};
+  const daysObj = (typeof ADVENT_DAYS === "object" && ADVENT_DAYS !== null) ? ADVENT_DAYS : {};
+  const custom = daysObj[dayNum] || {};
   return {
     day: dayNum,
     title: custom.title || `Giorno ${dayNum}`,
@@ -58,6 +64,7 @@ function getDayContent(dayNum) {
 }
 
 function renderCalendar() {
+  if (!grid) return;
   grid.innerHTML = "";
 
   for (let dayNum = 1; dayNum <= 25; dayNum++) {
@@ -108,7 +115,7 @@ function openDayModal(data, cardElement) {
   document.getElementById("modal-letter").textContent = data.letter;
 
   const couponWrapper = document.getElementById("modal-coupon-wrapper");
-  if (data.coupon && data.coupon.trim() !== "") {
+  if (data.coupon && String(data.coupon).trim() !== "") {
     document.getElementById("modal-coupon").textContent = data.coupon;
     couponWrapper.style.display = "block";
   } else {
@@ -118,7 +125,6 @@ function openDayModal(data, cardElement) {
   const mediaContainer = document.getElementById("modal-media");
   mediaContainer.innerHTML = "";
 
-  // 1. Video da Google Drive (se presente driveVideo)
   const driveId = extractDriveFileId(data.driveVideo);
   if (driveId) {
     const iframeEl = document.createElement("iframe");
@@ -132,7 +138,6 @@ function openDayModal(data, cardElement) {
     mediaContainer.appendChild(iframeEl);
   }
 
-  // 2. Video locale in cartella media/N.mp4 (se presente)
   const videoEl = document.createElement("video");
   videoEl.controls = true;
   videoEl.playsInline = true;
@@ -141,20 +146,21 @@ function openDayModal(data, cardElement) {
   videoEl.onerror = () => videoEl.remove();
   mediaContainer.appendChild(videoEl);
 
-  // 3. Lista foto in data.photos oppure media/N.jpg
   const photoList = data.photos.length > 0 ? data.photos : [data.photoPath];
   photoList.forEach((src, index) => {
-    if (!src || src.trim() === "") return;
+    if (!src || String(src).trim() === "") return;
     const imgEl = document.createElement("img");
     imgEl.alt = `Ricordo ${index + 1} del ${data.day} dicembre`;
-    imgEl.src = src.trim();
+    imgEl.src = String(src).trim();
     imgEl.onerror = () => imgEl.remove();
     mediaContainer.appendChild(imgEl);
   });
 
   if (!openedDays.includes(data.day)) {
     openedDays.push(data.day);
-    localStorage.setItem("openedAdventDays", JSON.stringify(openedDays));
+    try {
+      localStorage.setItem("openedAdventDays", JSON.stringify(openedDays));
+    } catch (e) {}
     cardElement.classList.add("opened");
   }
 
@@ -166,20 +172,14 @@ function closeModal() {
   if (activeVideo) activeVideo.pause();
   const activeIframe = modal.querySelector("iframe");
   if (activeIframe) {
-    // Ricarica l'iframe per interrompere la riproduzione di Drive alla chiusura
     const currentSrc = activeIframe.src;
     activeIframe.src = currentSrc;
   }
   modal.classList.add("hidden");
 }
 
-closeModalBtn.addEventListener("click", closeModal);
-modalBackdrop.addEventListener("click", closeModal);
-document.addEventListener("keydown", (e) => {
-  if (e.key === "Escape") closeModal();
-});
-
-renderCalendar();
+if (closeModalBtn) closeModalBtn.addEventListener("click", closeModal);
+if (modalBackdrop) modalBackdrop.addEventListener("click", closeModal);
 document.addEventListener("keydown", (e) => {
   if (e.key === "Escape") closeModal();
 });
