@@ -52,7 +52,7 @@ const ADVENT_DAYS = {
   },
   9: {
     title: "Giorno 9",
-    letter: "O PAZZ. \n STAI ATTENTA CHE STA ANCHE A PORTICI ED E' PAZZO DI TE. \n TU O FAJ ASCI SEMP PAZZ. \n\n Buongiornissimo piccola. \n Oggi, visto che è dieci direi di elencare 10 motivi per cui sono fortunato: \n 1) Ho incontrato te. \n 2) Sto con te. \n 3) 1. \n 4) 1. \n 5) 1. \n 6) 2. \n 7) 1. \n 8) 2. \n 9) 2. 10) Dai ti sto sfottendo, sei fantastica e sarebbe riduttivo elencarne 10. \n Voto a te 1314 (vai a vedere nel linguaggio dell'amore.)
+    letter: "O PAZZ. \n STAI ATTENTA CHE STA ANCHE A PORTICI ED E' PAZZO DI TE. \n TU O FAJ ASCI SEMP PAZZ. \n\n Buongiornissimo piccola. \n Oggi, visto che è dieci direi di elencare 10 motivi per cui sono fortunato: \n 1) Ho incontrato te. \n 2) Sto con te. \n 3) 1. \n 4) 1. \n 5) 1. \n 6) 2. \n 7) 1. \n 8) 2. \n 9) 2. 10) Dai ti sto sfottendo, sei fantastica e sarebbe riduttivo elencarne 10. \n Voto a te 1314 (vai a vedere nel linguaggio dell'amore.)",
     coupon: "BUONO PER UNA CENA",
     photos: []
   },
