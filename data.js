@@ -15,21 +15,21 @@ const ADVENT_DAYS = {
     photos: []
   },
   3: {
-    title: "Senti la Canzone e Leggi il Messaggio",
+    title: "Giorno 3",
     letter: "Amore buongiornissimo, oggi è il 3 ,3 mi ricorda quanti siamo quando ti abbraccio (io ,te e....). \n\n Sai a volte mi chiedo come fai ad essere così provocante ma poi mi ricordo che ho scelto la ragazza più bella di sempre e quindi è ovvio. \n\n Oggi hai ricevuto un buono",
     coupon: "Buono per un abbraccio infinito 🤗",
     photos: []
   },
   4: {
     title: "Giorno 4",
+    youtubeVideo: "https://www.youtube.com/watch?v=Z3STT3ic1WM&list=RDZ3STT3ic1WM&start_radio=1",
     letter: "Buongiorno piccina,ti do spoiler tanto penso ti dimenticherai,però questo sarà lo sfondo della nostra proposta,non ti spoiler altro . \n La parte in cui lo farò già l'ho scelta, cioè 0:42-1:18 (speriamo ti dimentichi così è più bella la sorpresa).\n\n Comunque per ora ti elenco motivi per cui sposarti:\n\n -donna più bella al mondo \n\n -inteliggente \n\n -possessiva \n\n -fedele anche se non mi va bene che respiri aria condivisa con altri maschi \n\n -futura guiness world mom \n\n -perfetta \n\n -piccolina",
-    coupon: "Buono per una cioccolata calda 🍫. \n\n Piccola ti ricordi la cioccolata che ti feci ehhhh?? \n Buongiornissimo prima di tutto e comunque stasera cantiamo dara dandera (capisci quale). \n\n Ti amo tanto (per il buono scrivimi e ti spiego)",
     photos: []
   },
   5: {
     title: "Giorno 5",
     letter: "Amore ogni volta che vedo questo video mi ricordo quanto sei piccina e mi fa emozionare. \n\n Poi purtroppo mi ricorda quel video la che non ti voglio ricordare e mi piange il cuore. \n Sare io ci sono e ci sarò sempre quindi qualunque cosa chiamami, sfogati io ti aiuto. \n\n Ti amo tanto tanto ❤️❤️",
-    coupon: "Buono per una passeggiata insieme ✨",
+    coupon: "Buono per una cioccolata calda 🍫",
     photos: []
   },
   6: {
@@ -46,6 +46,7 @@ const ADVENT_DAYS = {
   },
   8: {
     title: "Giorno 8",
+    youtubeVideo: "https://www.youtube.com/watch?v==LrFOhoCU00Q&list=RDLrFOhoCU00Q&start_radio=1",
     letter: "Amore tu veramente mi fai stare bene,\n quando tutto intorno sembra pesare,\n basta un tuo sguardo o una parola,\n e ritrovo la mia pace. \n\n Non c'è molto da aggiungere: in mezzo al rumore di tutti i giorni,tra le tue braccia c'è il mio posto sicuro. Grazie per la calma e la gioia che mi porti.",
     coupon: "Buono per il dolce che preferisci 🍰",
     photos: []
@@ -64,6 +65,7 @@ const ADVENT_DAYS = {
   },
   11: {
     title: "Giorno 11",
+    youtubeVideo: "https://www.youtube.com/watch?v=rSiBJ4JRTv4&list=RDrSiBJ4JRTv4&start_radio=1",
     letter: "Amore questa canzone serve a ricordarti che veramente come noi non sarà mai nessuno perché nessuno avrà la fortuna apparte me di averti e di ridere,piangere e divertirsi 😉 con una persona fantastica come te",
     coupon: "Buono per una serata gaming o serie TV 🎮",
     photos: []
@@ -88,61 +90,64 @@ const ADVENT_DAYS = {
   },
   15: {
     title: "Giorno 15",
-    letter: "Scrivi qui la lettera del 15 dicembre...",
+    letter: "Buongiornissimo piccina bellissima. \n\n Amore io quando penso a te la prima cosa che penso è: \n Sguardo che incanta ogni istante, \n Emozioni che non ho mai provato, \n Istinto puro, dolcemente forte. \n Porti luce dove c'era ombra, \n Energia che fa battere il cuore, \n Riso che scioglie ogni pensiero, \n Forza gentile che mi tiene vicino, \n Eterno incanto nei tuoi gesti, \n Tenera anima che mi conquista, \n Tutte le cose belle hanno il tuo nome, \n Amore mio, davvero non ti cambierei mai. ",
     coupon: "Buono per un piccolo sfizio natalizio 🎄",
     photos: []
   },
   16: {
     title: "Giorno 16",
-    letter: "Scrivi qui la lettera del 16 dicembre...",
+    youtubeVideo: "https://www.youtube.com/watch?v=94Fp_YicW-E&list=RD94Fp_YicW-E&start_radio=1",
+    letter: "Amore è un po' come il nostro rapporto. \n Abbiamo una rosa ad unirci però a volte succede che escono delle spine che ci pungono e ci portano lacrime e dolore ; purtroppo quasi sempre è per colpa mia però ti prometto che sto migliorando.\n Detto questo ti prometto è l'unica un po' triste le altre tutte belle. \n\n Ti amo tanto tanto ❤️❤️",
     coupon: "Buono per decidere tu cosa fare stasera ⭐",
     photos: []
   },
   17: {
     title: "Giorno 17",
-    letter: "Scrivi qui la lettera del 17 dicembre...",
+    letter: "Amoreeeeeeeee buongiornooooooooo❤️❤️ \n\n Amoreeeeeee -7 ti rendi contoooo. Ora facciamo 2 anni insieme mi sto emozionando mentre ti sto scrivendo non ho parole. \n Noi,noi ,questo nostro legame se l'avessi immaginato non sarebbe stato così bello e non avrei mai immaginato una donna così (c'è veramente femmnnnnnnn),cazzimosa,caratterino e che ama sfottermi che mi fa impazzire perché lo adoro. \n Poi non ti sto a parlare di quei sorrisetti maliziosi mamma miiiiiiiiii❤️❤️. \n Noi:\n Niente c'è di più bello di \n Ogni passo insieme e di sentirsi \n Insostituibili",
     coupon: "Buono per una cioccolata calda ❄️",
     photos: []
   },
   18: {
     title: "Giorno 18",
-    letter: "Scrivi qui la lettera del 18 dicembre...",
+    letter: "Diva buongiornissimo come hai dormito?? \n\n Amoreeeee ma quanto sei babyssimaaaaaaaaa buono Ve il cioccolatino, il 21 vedrai che avrai già ti spoilero è un buono 😅😅. Amoreeeee ma quanto sei babyssimaaaaaaaaa buono Ve il cioccolatino, il 21 vedrai che avrai già ti spoilero è un buono 😅😅. Amore posso dire che se prima ero dipendente dalla cioccolata e dai videogiochi adesso ho trovato un'altra droga tu ne sai qualcosa??ti do qualche indizio,questa droga basta che mi sfiora le labbra e m fa mpazzi che non ti so spiegare,ma non solo a me,a tutto di me. C'è glia come devo fare ho una dipendenza da S.A.R.A. Amoreeeee ma quanto sei babyssimaaaaaaaaa buono Ve il cioccolatino, il 21 vedrai che avrai già ti spoilero è un buono 😅😅. Amore posso dire che se prima ero dipendente dalla cioccolata e dai videogiochi adesso ho trovato un'altra droga tu ne sai qualcosa??ti do qualche indizio,questa droga basta che mi sfiora le labbra e m fa mpazzi che non ti so spiegare,ma non solo a me,a tutto di me. C'è glia come devo fare ho una dipendenza da S.A.R.A Amore posso dire che se prima ero dipendente dalla cioccolata e dai videogiochi adesso ho trovato un'altra droga tu ne sai qualcosa??ti do qualche indizio,questa droga basta che mi sfiora le labbra e m fa mpazzi che non ti so spiegare,ma non solo a me,a tutto di me. C'è glia come devo fare ho una dipendenza da S.A.R.A \n\n Sguardo che ti manda in tilt \n A facc comm si tost mamma mi❤️❤️ \n Ritmo che ti toglie il fiato \n Attrazione che non ti molla più",
     coupon: "Buono per un momento solo nostro ❤️",
     photos: []
   },
   19: {
     title: "Giorno 19",
-    letter: "Scrivi qui la lettera del 19 dicembre...",
+    youtubeVideo: ""https://www.youtube.com/watch?v=-YsTmND44u0&list=RD-YsTmND44u0&start_radio=1",
+    letter: "Piccere io t'amm proprio assaje non posso stare senza te. \n\n Non c'è molto da aggiungere,credo che la canzone dica tutto. Mi raccomando io ti voglio però senz cammis \n\n Amoreeeeeeeee -4 ormai la lacrima mi sta scendendo mannaggia a te 😠😠. C'è glia fai piangere il gigante. Piccere io ogni giorno ti amo chiù assaje come devo fare",
     coupon: "Buono per una pizza o sushi insieme 🍣",
     photos: []
   },
   20: {
     title: "Giorno 20",
-    letter: "Scrivi qui la lettera del 20 dicembre...",
-    coupon: "Buono per un pensiero speciale ✨",
+    letter: "Amoreeeeeee -4, mamma mia non vedo l'ora. \n Ti amo. Ti amo. Ti amo. Ti amo. TI AMO.",
+    coupon: "Buono per CIOCCOLATTNO \n Spendibile selezionando una settimana in cui il sottoscritto ti porterà un cioccolattino/caramella diversa così che il tuo pancino sarà soddisfatto 😋😋",
     photos: []
   },
   21: {
     title: "Giorno 21",
-    letter: "Scrivi qui la lettera del 21 dicembre...",
-    coupon: "Buono per un brindisi anticipato 🥂",
+    letter: "Buongiorno bambola hai dormito bene (affermazione) \n\n -3 non ci credooooooooooooooooooo che bello❤️. \n Amoreeeee mamma mia quel sorriso ma come lo amo ma come lo amo mi fa sciogliere spero di farti sempre sorridere . Ma poi sei così stupendissima bassina piccolissimissimissimissimissimissimissimissima❤️❤️ ",
+    coupon: "",
     photos: []
   },
   22: {
     title: "Giorno 22",
-    letter: "Scrivi qui la lettera del 22 dicembre...",
+    youtubeVideo: ""https://www.youtube.com/watch?v=4d-Nomzrr8w&list=RD4d-Nomzrr8w&start_radio=1",
+    letter: "Amore ti dedico questa canzone pecche i vogl sta sul cu te e farò a pugni e calci con chiunque per difenderti e tenerti vicino a me . \n Non sarai più di nessun'altro!!!!!!!!! \n A proposito prossima volta t magn propr gnam gnam gnam gnam 😋😋 ",
     coupon: "Buono per il tuo snack preferito 🍬",
     photos: []
   },
   23: {
     title: "Giorno 23",
-    letter: "Scrivi qui la lettera del 23 dicembre...",
+    letter: "",
     coupon: "Buono verso la Vigilia 🎁",
     photos: []
   },
   24: {
     title: "La Vigilia di Natale ✨",
-    letter: "Scrivi qui la lettera speciale del 24 dicembre...",
+    letter: "Amoreeeeeeeeeeeee buon anniversariooooooooooooooo❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️ ",
     coupon: "Buono speciale della Vigilia 🌟",
     photos: []
   },
