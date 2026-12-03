@@ -16,25 +16,25 @@ const ADVENT_DAYS = {
   },
   3: {
     title: "Giorno 3",
-    letter: "Scrivi qui la lettera del 3 dicembre...",
+    letter: "Amore buongiornissimo, oggi è il 3 ,3 mi ricorda quanti siamo quando ti abbraccio (io ,te e....). \n\n Sai a volte mi chiedo come fai ad essere così provocante ma poi mi ricordo che ho scelto la ragazza più bella di sempre e quindi è ovvio. \n\n Oggi hai ricevuto un buono",
     coupon: "Buono per un abbraccio infinito 🤗",
     photos: []
   },
   4: {
     title: "Giorno 4",
-    letter: "Scrivi qui la lettera del 4 dicembre...",
+    letter: "Buongiorno piccina,ti do spoiler tanto penso ti dimenticherai,però questo sarà lo sfondo della nostra proposta,non ti spoiler altro . \n La parte in cui lo farò già l'ho scelta, cioè 0:42-1:18 (speriamo ti dimentichi così è più bella la sorpresa).\n\n Comunque per ora ti elenco motivi per cui sposarti:\n\n -donna più bella al mondo \n\n -inteliggente \n\n -possessiva \n\n -fedele anche se non mi va bene che respiri aria condivisa con altri maschi \n\n -futura guiness world mom \n\n -perfetta \n\n -piccolina",
     coupon: "Buono per un caffè o una cioccolata calda 🍫",
     photos: []
   },
   5: {
     title: "Giorno 5",
-    letter: "Scrivi qui la lettera del 5 dicembre...",
+    letter: "Amore ogni volta che vedo questo video mi ricordo quanto sei piccina e mi fa emozionare. \n\n Poi purtroppo mi ricorda quel video la che non ti voglio ricordare e mi piange il cuore. \n Sare io ci sono e ci sarò sempre quindi qualunque cosa chiamami, sfogati io ti aiuto. \n\n Ti amo tanto tanto ❤️❤️",
     coupon: "Buono per una passeggiata insieme ✨",
     photos: []
   },
   6: {
     title: "Giorno 6",
-    letter: "Scrivi qui la lettera del 6 dicembre...",
+    letter: "Baby sei una stella,\n brilli e sei la mia perla,\n onde e mari agitati non mi possono fermare, \na al sol nome mi urge arrivare. \n\n Sotto questo cielo che ci fa sognare,\n tra i battiti del cuore non so più aspettare,\n ogni passo ora porta dritto a te,\n nessun confine esiste più per me. \n\n Ma mi batte sempre più forte il cuore,\n quasi servisse un defibrillatore,\n non lo riesco più a fermare,\n quando ti vedo arrivare. \n\n E quando incrocio finalmente i tuoi occhi,\n il tempo si ferma e il mondo si blocca,\n resta solo la magia di questo istante,\n tu sei la mia rotta, il mio porto, il mio diamante. \n\n E allora alla domanda: <Come posso provare tanto amore?>,\n risponderà di getto il mio cuore,\n ricordando che per nulla al mondo ti lascerò andare .\n\n(Ma soprattutto che sei solo mia e non mi piace condividere)",
     coupon: "Buono per una cena o un aperitivo 🍕",
     photos: []
   },
