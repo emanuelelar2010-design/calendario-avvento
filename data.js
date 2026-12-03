@@ -1,16 +1,16 @@
 const ADVENT_DAYS = {
   1: {
     title: "Giorno 1 — Si parte!",
-    letter: "Ventiquattro giorni per romperti le scatole anche appena ti svegli,\n\n e per ricordarti di quanto sei speciale ❤️ " ,
+    letter: "Ventiquattro giorni per romperti le scatole anche appena ti svegli e per ricordarti di quanto sei speciale. \n\n Padrona so che alcune volte non riesco a mostrarti quanto tu sia importante per me e spero questo te lo faccia capire. \n\n Per oggi ti lascio qualche foto tua troppo carina bellina ❤️ " ,
     coupon: "Buono per una colazione insieme ☕",
     photos: [
       "media/1.jpg"
-    ]
+    ],
     driveVideo: "https://drive.google.com/file/d/1lDDKuJtptlN3vXp_u6lKrFvd-BNh-FGy/view?usp=sharing"
   },
   2: {
     title: "Giorno 2",
-    letter: "Scrivi qui la lettera del 2 dicembre...",
+    letter: "Piccola peste buongiornooooooo,come hai dormito??spero bene. Piccolo spoiler sul regalo, c'entra qualcosa il 2🤷. \n\n Oggi due come gli anni che faremo. Piccola ti lascio un ricordo del nostro primo viaggio...",
     coupon: "Buono per scegliere il film della serata 🎬",
     photos: []
   },
