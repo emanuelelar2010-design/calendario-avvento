@@ -115,7 +115,7 @@ const ADVENT_DAYS = {
   },
   19: {
     title: "Giorno 19",
-    youtubeVideo: ""https://www.youtube.com/watch?v=-YsTmND44u0&list=RD-YsTmND44u0&start_radio=1",
+    youtubeVideo: "https://www.youtube.com/watch?v=-YsTmND44u0&list=RD-YsTmND44u0&start_radio=1",
     letter: "Piccere io t'amm proprio assaje non posso stare senza te. \n\n Non c'è molto da aggiungere,credo che la canzone dica tutto. Mi raccomando io ti voglio però senz cammis \n\n Amoreeeeeeeee -4 ormai la lacrima mi sta scendendo mannaggia a te 😠😠. C'è glia fai piangere il gigante. Piccere io ogni giorno ti amo chiù assaje come devo fare",
     coupon: "Buono per una pizza o sushi insieme 🍣",
     photos: []
