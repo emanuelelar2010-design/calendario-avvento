@@ -4,6 +4,7 @@ const modalBackdrop = document.getElementById("modal-backdrop");
 const closeModalBtn = document.getElementById("close-modal");
 const toast = document.getElementById("toast");
 
+// Aggiungi ?preview=1 all'URL per testare tutte le caselle
 const urlParams = new URLSearchParams(window.location.search);
 const isPreviewMode = urlParams.get("preview") === "1";
 
@@ -11,7 +12,7 @@ function getUnlockedMaxDay() {
   if (isPreviewMode) return 25;
 
   const now = new Date();
-  const month = now.getMonth();
+  const month = now.getMonth(); // Dicembre = 11
   const date = now.getDate();
 
   if (month === 11) {
@@ -48,6 +49,18 @@ function extractDriveFileId(input) {
   return trimmed;
 }
 
+function extractYouTubeId(input) {
+  if (!input) return "";
+  const trimmed = String(input).trim();
+  const shortMatch = trimmed.match(/youtu\.be\/([a-zA-Z0-9_-]{6,})/);
+  if (shortMatch) return shortMatch[1];
+  const watchMatch = trimmed.match(/[?&]v=([a-zA-Z0-9_-]{6,})/);
+  if (watchMatch) return watchMatch[1];
+  const embedMatch = trimmed.match(/\/(?:embed|shorts)\/([a-zA-Z0-9_-]{6,})/);
+  if (embedMatch) return embedMatch[1];
+  return trimmed;
+}
+
 function getDayContent(dayNum) {
   const daysObj = (typeof ADVENT_DAYS === "object" && ADVENT_DAYS !== null) ? ADVENT_DAYS : {};
   const custom = daysObj[dayNum] || {};
@@ -58,6 +71,7 @@ function getDayContent(dayNum) {
     coupon: custom.coupon || "",
     photos: Array.isArray(custom.photos) ? custom.photos : [],
     driveVideo: custom.driveVideo || "",
+    youtubeVideo: custom.youtubeVideo || "",
     videoPath: `media/${dayNum}.mp4`,
     photoPath: `media/${dayNum}.jpg`
   };
@@ -125,6 +139,7 @@ function openDayModal(data, cardElement) {
   const mediaContainer = document.getElementById("modal-media");
   mediaContainer.innerHTML = "";
 
+  // 1. Video da Google Drive
   const driveId = extractDriveFileId(data.driveVideo);
   if (driveId) {
     const iframeEl = document.createElement("iframe");
@@ -138,6 +153,22 @@ function openDayModal(data, cardElement) {
     mediaContainer.appendChild(iframeEl);
   }
 
+  // 2. Canzone / video da YouTube
+  const ytId = extractYouTubeId(data.youtubeVideo);
+  if (ytId) {
+    const ytIframe = document.createElement("iframe");
+    ytIframe.src = `https://www.youtube.com/embed/${ytId}`;
+    ytIframe.title = `Canzone del giorno ${data.day}`;
+    ytIframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+    ytIframe.allowFullscreen = true;
+    ytIframe.style.width = "100%";
+    ytIframe.style.aspectRatio = "16 / 9";
+    ytIframe.style.border = "0";
+    ytIframe.style.borderRadius = "12px";
+    mediaContainer.appendChild(ytIframe);
+  }
+
+  // 3. Video locale in cartella media/N.mp4
   const videoEl = document.createElement("video");
   videoEl.controls = true;
   videoEl.playsInline = true;
@@ -146,6 +177,7 @@ function openDayModal(data, cardElement) {
   videoEl.onerror = () => videoEl.remove();
   mediaContainer.appendChild(videoEl);
 
+  // 4. Lista foto in data.photos oppure media/N.jpg
   const photoList = data.photos.length > 0 ? data.photos : [data.photoPath];
   photoList.forEach((src, index) => {
     if (!src || String(src).trim() === "") return;
@@ -170,11 +202,14 @@ function openDayModal(data, cardElement) {
 function closeModal() {
   const activeVideo = modal.querySelector("video");
   if (activeVideo) activeVideo.pause();
-  const activeIframe = modal.querySelector("iframe");
-  if (activeIframe) {
-    const currentSrc = activeIframe.src;
-    activeIframe.src = currentSrc;
-  }
+
+  const iframes = modal.querySelectorAll("iframe");
+  iframes.forEach((frame) => {
+    const currentSrc = frame.src;
+    frame.src = "";
+    frame.src = currentSrc;
+  });
+
   modal.classList.add("hidden");
 }
 
