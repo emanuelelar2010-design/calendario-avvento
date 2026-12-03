@@ -23,7 +23,7 @@ const ADVENT_DAYS = {
   4: {
     title: "Giorno 4",
     youtubeVideo: "https://www.youtube.com/watch?v=Z3STT3ic1WM&list=RDZ3STT3ic1WM&start_radio=1",
-    letter: "Buongiorno piccina,ti do spoiler tanto penso ti dimenticherai,però questo sarà lo sfondo della nostra proposta,non ti spoiler altro . \n La parte in cui lo farò già l'ho scelta, cioè 0:42-1:18 (speriamo ti dimentichi così è più bella la sorpresa).\n\n Comunque per ora ti elenco motivi per cui sposarti:\n\n -donna più bella al mondo \n\n -inteliggente \n\n -possessiva \n\n -fedele anche se non mi va bene che respiri aria condivisa con altri maschi \n\n -futura guiness world mom \n\n -perfetta \n\n -piccolina",
+    letter: "Buongiorno piccina,ti do spoiler tanto penso ti dimenticherai,però questo sarà lo sfondo della nostra proposta,non ti spoiler altro . \n La parte in cui lo farò già l'ho scelta, cioè 0:42-1:18 (speriamo ti dimentichi così è più bella la sorpresa).\n\n Comunque per ora ti elenco motivi per cui sposarti:\n\n -donna più bella al mondo \n\n -intelligente \n\n -possessiva \n\n -fedele anche se non mi va bene che respiri aria condivisa con altri maschi \n\n -futura guiness world mom \n\n -perfetta \n\n -piccolina",
     photos: []
   },
   5: {
@@ -134,7 +134,7 @@ const ADVENT_DAYS = {
   },
   22: {
     title: "Giorno 22",
-    youtubeVideo: ""https://www.youtube.com/watch?v=4d-Nomzrr8w&list=RD4d-Nomzrr8w&start_radio=1",
+    youtubeVideo: "https://www.youtube.com/watch?v=4d-Nomzrr8w&list=RD4d-Nomzrr8w&start_radio=1",
     letter: "Amore ti dedico questa canzone pecche i vogl sta sul cu te e farò a pugni e calci con chiunque per difenderti e tenerti vicino a me . \n Non sarai più di nessun'altro!!!!!!!!! \n A proposito prossima volta t magn propr gnam gnam gnam gnam 😋😋 ",
     coupon: "Buono per il tuo snack preferito 🍬",
     photos: []
