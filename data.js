@@ -46,9 +46,8 @@ const ADVENT_DAYS = {
   9: {
     title: "Giorno 9",
     letter: "Piccolaaaaa ma come sei babyyyyyyyyy. \n\n Questa foto offre un indizio su uno dei prossimi regali (non è detto che sia per natale e vabbè 🤷). \n Baby come ti sei svegliata???? \n Sei e sarai sempre la mia piccolina chiunque ti dà fastidio verrà fortemente preso a botte \n (ecco infatti tutti i maschi perché ti da fastidio tutto il genere maschile ho deciso io). \n\n Ah  e ovviamente tranne me✌️",
-    photos: []",
+    photos: [],
     coupon: "BUONO PER UNA CENA",
-    photos: []
   },
   10: {
     title: "Giorno 10",
