@@ -2,16 +2,25 @@ const ADVENT_DAYS = {
   1: {
     title: "Giorno 1 — Si parte!",
     letter: "Ventiquattro giorni per romperti le scatole anche appena ti svegli e per ricordarti di quanto sei speciale. \n\n Padrona so che alcune volte non riesco a mostrarti quanto tu sia importante per me e spero questo te lo faccia capire. \n\n Per oggi ti lascio qualche foto tua troppo carina bellina ❤️ " ,
+    drivePhotos: [
+      "https://drive.google.com/file/d/1B8ufyr3Y811STrTuGKYvwLxJ0tR25rWL/view?usp=drivesdk",
+      "https://drive.google.com/file/d/1_FxgPK5BWwC53Ct-XrvVDWmHBT40szCO/view?usp=drivesdk",
+      "https://drive.google.com/file/d/1jq8YCptzCEsBgxsmWqefwqDwK2FQAIf6/view?usp=drivesdk"
+      ],
   },
   2: {
     title: "Giorno 2",
     letter: "Piccola peste buongiornooooooo,come hai dormito??spero bene. Piccolo spoiler sul regalo, c'entra qualcosa il 2🤷. \n\n Oggi due come gli anni che faremo. Piccola ti lascio un ricordo del nostro primo viaggio...",
-    photos: []
+    drivePhotos: [
+      "https://drive.google.com/file/d/16mJiT-HgrWl2eGPjBCI6OJ45gKeuHXoR/view?usp=drivesdk"
+      ],
   },
   3: {
     title: "Giorno 3",
     letter: "Amore buongiornissimo, oggi è il 3 ,3 mi ricorda quanti siamo quando ti abbraccio (io ,te e....). \n\n Sai a volte mi chiedo come fai ad essere così provocante ma poi mi ricordo che ho scelto la ragazza più bella di sempre e quindi è ovvio. \n\n Oggi hai ricevuto un buono",
-    photos: []
+    drivePhotos: [
+      "https://drive.google.com/file/d/1Nsr4LePcoLYGRXQ0KZVNTxk_tdfcr7Tg/view?usp=drivesdk"
+      ],
   },
   4: {
     title: "Giorno 4",
@@ -22,17 +31,24 @@ const ADVENT_DAYS = {
   5: {
     title: "Giorno 5",
     letter: "Amore ogni volta che vedo questo video mi ricordo quanto sei piccina e mi fa emozionare. \n\n Poi purtroppo mi ricorda quel video la che non ti voglio ricordare e mi piange il cuore. \n Sare io ci sono e ci sarò sempre quindi qualunque cosa chiamami, sfogati io ti aiuto. \n\n Ti amo tanto tanto ❤️❤️",
-    photos: []
+    driveVideo: [
+      "https://drive.google.com/file/d/1R9rMyHVIB1gY3T9RnfCoXU4t4hl835Lw/view?usp=drivesdk"
+      ],
   },
   6: {
     title: "La Mia Baby",
     letter: "Baby sei una stella,\n brilli e sei la mia perla,\n onde e mari agitati non mi possono fermare, \na al sol nome mi urge arrivare. \n\n Sotto questo cielo che ci fa sognare,\n tra i battiti del cuore non so più aspettare,\n ogni passo ora porta dritto a te,\n nessun confine esiste più per me. \n\n Ma mi batte sempre più forte il cuore,\n quasi servisse un defibrillatore,\n non lo riesco più a fermare,\n quando ti vedo arrivare. \n\n E quando incrocio finalmente i tuoi occhi,\n il tempo si ferma e il mondo si blocca,\n resta solo la magia di questo istante,\n tu sei la mia rotta, il mio porto, il mio diamante. \n\n E allora alla domanda: <Come posso provare tanto amore?>,\n risponderà di getto il mio cuore,\n ricordando che per nulla al mondo ti lascerò andare .\n\n(Ma soprattutto che sei solo mia e non mi piace condividere)",
-    photos: []
+    drivePhotos: [
+      "https://drive.google.com/file/d/1RbBIQ_cyh76e0ELIQgwZYIxMETwL_Hb8/view?usp=drivesdk",
+      "https://drive.google.com/file/d/1AnNRQNqNK8gRYkx7pDJAiWr4X6YSM-2r/view?usp=drivesdk"
+      ],
   },
   7: {
     title: "Giorno 7",
     letter: "La mia regina come ha dormito ??!!!!!! \n\n Comunque devo dire è cambiato il modo in cui marchi il territorio,\n prima l'elastico,poi questo,poi i succhiotti \n però io voglio la bretella del reggisenooooo \n oppure oppure va bene anche mutanda io accetto 🙃. \n\n Comunque reginetta tu ordina e il eseguirò sempre \n (ordinami di spogliarti e continuare come voglio dai dai ). \n\n Baby comunque oggi ti voglio lasciare un ricordo,scrivimi e ti giro un video.",
-    photos: []
+    drivePhotos: [
+      "https://drive.google.com/file/d/1kobzIgsOfdLcYRS2g6D6DlGhuTFZAUQy/view?usp=drivesdk"
+      ],
   },
   8: {
     title: "Giorno 8",
@@ -43,13 +59,16 @@ const ADVENT_DAYS = {
   9: {
     title: "Giorno 9",
     letter: "Piccolaaaaa ma come sei babyyyyyyyyy. \n\n Questa foto offre un indizio su uno dei prossimi regali (non è detto che sia per natale e vabbè 🤷). \n Baby come ti sei svegliata???? \n Sei e sarai sempre la mia piccolina chiunque ti dà fastidio verrà fortemente preso a botte \n (ecco infatti tutti i maschi perché ti da fastidio tutto il genere maschile ho deciso io). \n\n Ah  e ovviamente tranne me✌️",
-    photos: [],
-    coupon: "BUONO PER UNA CENA",
+    drivePhotos: [
+      "https://drive.google.com/file/d/1bye7xa6w7NvxCmF4hfLQLBUIIde_YzIF/view?usp=drivesdk"
+      ],
   },
   10: {
     title: "Giorno 10",
     letter: "O PAZZ. \n STAI ATTENTA CHE STA ANCHE A PORTICI ED E' PAZZO DI TE. \n TU O FAJ ASCI SEMP PAZZ. \n\n Buongiornissimo piccola. \n Oggi, visto che è dieci direi di elencare 10 motivi per cui sono fortunato: \n 1) Ho incontrato te. \n 2) Sto con te. \n 3) 1. \n 4) 1. \n 5) 1. \n 6) 2. \n 7) 1. \n 8) 2. \n 9) 2. 10) Dai ti sto sfottendo, sei fantastica e sarebbe riduttivo elencarne 10. \n Voto a te 1314 (vai a vedere nel linguaggio dell'amore.)",
-    photos: []
+    drivePhotos: [
+      "https://drive.google.com/file/d/1ZWtf24jVkaGaFP4epnZZd1MIIfQKVo94/view?usp=drivesdk"
+      ],
   },
   11: {
     title: "Giorno 11",
@@ -60,18 +79,24 @@ const ADVENT_DAYS = {
   12: {
     title: "Giorno 12",
     letter: "Oggi è il dodicesimo giorno, e il mio pensiero fisso come sempre sei tu. \n\n Non sei una donna,sei LA donna ,come dici tu femmnnnnnn. \n Devo essere sincero non mi aspettavo proprio che andasse così ,ne avrei potuto immaginare di stare così bene con te. \n Solo con te mi sento a casa e comunque ti stimo ,sei la mia ispirazione per un sacco di cose giuro❤️. \n\n Ho voluto scriverti queste righe per ricordarti quanto ti ammiro e quanto ti voglio bene. \n Oggi la regola è una sola: niente pensieri tanto è finita la scuola, \n ci penso io a farti stare bene.",
-    photos: []
+    drivePhotos: [
+      "https://drive.google.com/file/d/1d9aT6bKOTnDWYAIU70-_irI2UmkpU-T6/view?usp=drivesdk"
+      ],
   },
   13: {
     title: "Giorno 13",
     letter: "Buongiorno piccolaaaaa. \n\n Scegli un giorno che ci mettiamo a cantare insieme Gigiiiiiiii. \n Avvisami un po' prima così me le ripeto. \n Comunque devo dire che io all' inizio pensavo: Gigi, che palle. \n Però devo dire la verità, è un poeta. \n (avevi ragione) ",
-     photos: []
+    drivePhotos: [
+      "https://drive.google.com/file/d/1dw1wnkwF7BgmpwkwgA1Jf-tpHMcBcib2/view?usp=drivesdk"
+      ],
   },
   14: {
     title: "Giorno 14",
     letter: "Buongionrissimooooooooo \n\n Amore mancano 10 giorniiiiiiiiii. \n\n Calma calma io sto calmissimo (spoiler non è vero non vedo l'ora) . \n 10 giorni e ti do i regaliiiiiiiiiii siiiiiiiiiiiiii, io non vedo l'ora anche di ricevere il tuo perché non ne ho proprio idea. \n Dai mancano 10 giorni ti do un indizio su uno dei regali: te lo strapperei di dosso 😅😅opsssssss troppi indizi ",
     coupon: "Buono per una Canzone di Gigi",
-    photos: []
+    drivePhotos: [
+      "https://drive.google.com/file/d/11z5XKsEprdMWZrQvtTogsUVWSo7siRJ8/view?usp=drivesdk"
+      ],
   },
   15: {
     title: "Giorno 15",
