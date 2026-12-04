@@ -129,7 +129,7 @@ const ADVENT_DAYS = {
   },
   24: {
     title: "La Vigilia di Natale ✨",
-    letter: "Amoreeeeeeeeeeeee buon anniversariooooooooooooooo❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️ ",
+    letter: "Amoreeeeeeeeeeeee buon anniversariooooooooooooooo❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️ \n\n Buon anniversario e buona vigilia. Le cose belle te le scriverò su WhatsApp o le dirò dal vivo. \n Voglio solo dire che vabbè ormai sto piangendo grazie piccola avevo gli occhi un po' secchi 😜❤️ e che è una cosa così bella essere arrivati fino e qua . \n Ti amo ti amo e ti amerò sempre . IERI OGGI E DOMANI. \n\n Non indugio troppo che il resto te lo dirò quel giorno. ",
      photos: []
   },
   25: {
