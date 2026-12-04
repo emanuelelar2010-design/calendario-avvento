@@ -5,6 +5,9 @@ const ADVENT_DAYS = {
     photos: [
       "media/1.jpg"
     ],
+    drivePhotos: [
+      "https://drive.google.com/file/d/ID_DEL_FILE/view?usp=sharing"
+    ]
   },
   2: {
     title: "Giorno 2",
