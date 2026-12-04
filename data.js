@@ -45,13 +45,14 @@ const ADVENT_DAYS = {
   },
   9: {
     title: "Giorno 9",
-    letter: "O PAZZ. \n STAI ATTENTA CHE STA ANCHE A PORTICI ED E' PAZZO DI TE. \n TU O FAJ ASCI SEMP PAZZ. \n\n Buongiornissimo piccola. \n Oggi, visto che è dieci direi di elencare 10 motivi per cui sono fortunato: \n 1) Ho incontrato te. \n 2) Sto con te. \n 3) 1. \n 4) 1. \n 5) 1. \n 6) 2. \n 7) 1. \n 8) 2. \n 9) 2. 10) Dai ti sto sfottendo, sei fantastica e sarebbe riduttivo elencarne 10. \n Voto a te 1314 (vai a vedere nel linguaggio dell'amore.)",
+    letter: "Piccolaaaaa ma come sei babyyyyyyyyy. \n\n Questa foto offre un indizio su uno dei prossimi regali (non è detto che sia per natale e vabbè 🤷). \n Baby come ti sei svegliata???? \n Sei e sarai sempre la mia piccolina chiunque ti dà fastidio verrà fortemente preso a botte \n (ecco infatti tutti i maschi perché ti da fastidio tutto il genere maschile ho deciso io). \n\n Ah  e ovviamente tranne me✌️",
+    photos: []",
     coupon: "BUONO PER UNA CENA",
     photos: []
   },
   10: {
     title: "Giorno 10",
-    letter: "Piccolaaaaa ma come sei babyyyyyyyyy. \n\n Questa foto offre un indizio su uno dei prossimi regali (non è detto che sia per natale e vabbè 🤷). \n Baby come ti sei svegliata???? \n Sei e sarai sempre la mia piccolina chiunque ti dà fastidio verrà fortemente preso a botte \n (ecco infatti tutti i maschi perché ti da fastidio tutto il genere maschile ho deciso io). \n\n Ah  e ovviamente tranne me✌️",
+    letter: "O PAZZ. \n STAI ATTENTA CHE STA ANCHE A PORTICI ED E' PAZZO DI TE. \n TU O FAJ ASCI SEMP PAZZ. \n\n Buongiornissimo piccola. \n Oggi, visto che è dieci direi di elencare 10 motivi per cui sono fortunato: \n 1) Ho incontrato te. \n 2) Sto con te. \n 3) 1. \n 4) 1. \n 5) 1. \n 6) 2. \n 7) 1. \n 8) 2. \n 9) 2. 10) Dai ti sto sfottendo, sei fantastica e sarebbe riduttivo elencarne 10. \n Voto a te 1314 (vai a vedere nel linguaggio dell'amore.)",
     photos: []
   },
   11: {
@@ -67,12 +68,12 @@ const ADVENT_DAYS = {
   },
   13: {
     title: "Giorno 13",
-    letter: "Buongionrissimooooooooo \n\n Amore mancano 10 giorniiiiiiiiii. \n\n Calma calma io sto calmissimo (spoiler non è vero non vedo l'ora) . \n 10 giorni e ti do i regaliiiiiiiiiii siiiiiiiiiiiiii, io non vedo l'ora anche di ricevere il tuo perché non ne ho proprio idea. \n Dai mancano 10 giorni ti do un indizio su uno dei regali: te lo strapperei di dosso 😅😅opsssssss troppi indizi ",
+    letter: "Buongiorno piccolaaaaa. \n\n Scegli un giorno che ci mettiamo a cantare insieme Gigiiiiiiii. \n Avvisami un po' prima così me le ripeto. \n Comunque devo dire che io all' inizio pensavo: Gigi, che palle. \n Però devo dire la verità, è un poeta. \n (avevi ragione) ",
      photos: []
   },
   14: {
     title: "Giorno 14",
-    letter: "Buongiorno piccolaaaaa. \n\n Scegli un giorno che ci mettiamo a cantare insieme Gigiiiiiiii. \n Avvisami un po' prima così me le ripeto. \n Comunque devo dire che io all' inizio pensavo: Gigi, che palle. \n Però devo dire la verità, è un poeta. \n (avevi ragione) ",
+    letter: "Buongionrissimooooooooo \n\n Amore mancano 10 giorniiiiiiiiii. \n\n Calma calma io sto calmissimo (spoiler non è vero non vedo l'ora) . \n 10 giorni e ti do i regaliiiiiiiiiii siiiiiiiiiiiiii, io non vedo l'ora anche di ricevere il tuo perché non ne ho proprio idea. \n Dai mancano 10 giorni ti do un indizio su uno dei regali: te lo strapperei di dosso 😅😅opsssssss troppi indizi ",
     coupon: "Buono per una Canzone di Gigi",
     photos: []
   },
@@ -89,12 +90,12 @@ const ADVENT_DAYS = {
   },
   17: {
     title: "Giorno 17",
-    letter: "Amoreeeeeeeee buongiornooooooooo❤️❤️ \n\n Amoreeeeeee -7 ti rendi contoooo. Ora facciamo 2 anni insieme mi sto emozionando mentre ti sto scrivendo non ho parole. \n Noi,noi ,questo nostro legame se l'avessi immaginato non sarebbe stato così bello e non avrei mai immaginato una donna così (c'è veramente femmnnnnnnn),cazzimosa,caratterino e che ama sfottermi che mi fa impazzire perché lo adoro. \n Poi non ti sto a parlare di quei sorrisetti maliziosi mamma miiiiiiiiii❤️❤️. \n Noi:\n Niente c'è di più bello di \n Ogni passo insieme e di sentirsi \n Insostituibili",
+    letter: "Amoreeeeeeeee buongiornooooooooo❤️❤️ \n\n Amoreeeeeee -8 ti rendi contoooo. Ora facciamo 2 anni insieme mi sto emozionando mentre ti sto scrivendo non ho parole. \n Noi,noi ,questo nostro legame se l'avessi immaginato non sarebbe stato così bello e non avrei mai immaginato una donna così (c'è veramente femmnnnnnnn),cazzimosa,caratterino e che ama sfottermi che mi fa impazzire perché lo adoro. \n Poi non ti sto a parlare di quei sorrisetti maliziosi mamma miiiiiiiiii❤️❤️. \n Noi:\n Niente c'è di più bello di \n Ogni passo insieme e di sentirsi \n Insostituibili",
      photos: []
   },
   18: {
     title: "Giorno 18",
-    letter: "Diva buongiornissimo come hai dormito?? \n\n Amoreeeee ma quanto sei babyssimaaaaaaaaa buono Ve il cioccolatino, il 21 vedrai che avrai già ti spoilero è un buono 😅😅. Amoreeeee ma quanto sei babyssimaaaaaaaaa buono Ve il cioccolatino, il 21 vedrai che avrai già ti spoilero è un buono 😅😅. Amore posso dire che se prima ero dipendente dalla cioccolata e dai videogiochi adesso ho trovato un'altra droga tu ne sai qualcosa??ti do qualche indizio,questa droga basta che mi sfiora le labbra e m fa mpazzi che non ti so spiegare,ma non solo a me,a tutto di me. C'è glia come devo fare ho una dipendenza da S.A.R.A. Amoreeeee ma quanto sei babyssimaaaaaaaaa buono Ve il cioccolatino, il 21 vedrai che avrai già ti spoilero è un buono 😅😅. Amore posso dire che se prima ero dipendente dalla cioccolata e dai videogiochi adesso ho trovato un'altra droga tu ne sai qualcosa??ti do qualche indizio,questa droga basta che mi sfiora le labbra e m fa mpazzi che non ti so spiegare,ma non solo a me,a tutto di me. C'è glia come devo fare ho una dipendenza da S.A.R.A Amore posso dire che se prima ero dipendente dalla cioccolata e dai videogiochi adesso ho trovato un'altra droga tu ne sai qualcosa??ti do qualche indizio,questa droga basta che mi sfiora le labbra e m fa mpazzi che non ti so spiegare,ma non solo a me,a tutto di me. C'è glia come devo fare ho una dipendenza da S.A.R.A \n\n Sguardo che ti manda in tilt \n A facc comm si tost mamma mi❤️❤️ \n Ritmo che ti toglie il fiato \n Attrazione che non ti molla più",
+    letter: "Diva buongiornissimo come hai dormito?? \n\n Amoreeeee ma quanto sei babyssimaaaaaaaaa buono Ve il cioccolatino, il 20 vedrai che avrai già ti spoilero è un buono 😅😅. Amoreeeee ma quanto sei babyssimaaaaaaaaa buono Ve il cioccolatino, il 21 vedrai che avrai già ti spoilero è un buono 😅😅. Amore posso dire che se prima ero dipendente dalla cioccolata e dai videogiochi adesso ho trovato un'altra droga tu ne sai qualcosa??ti do qualche indizio,questa droga basta che mi sfiora le labbra e m fa mpazzi che non ti so spiegare,ma non solo a me,a tutto di me. C'è glia come devo fare ho una dipendenza da S.A.R.A. Amoreeeee ma quanto sei babyssimaaaaaaaaa buono Ve il cioccolatino, il 21 vedrai che avrai già ti spoilero è un buono 😅😅. Amore posso dire che se prima ero dipendente dalla cioccolata e dai videogiochi adesso ho trovato un'altra droga tu ne sai qualcosa??ti do qualche indizio,questa droga basta che mi sfiora le labbra e m fa mpazzi che non ti so spiegare,ma non solo a me,a tutto di me. C'è glia come devo fare ho una dipendenza da S.A.R.A Amore posso dire che se prima ero dipendente dalla cioccolata e dai videogiochi adesso ho trovato un'altra droga tu ne sai qualcosa??ti do qualche indizio,questa droga basta che mi sfiora le labbra e m fa mpazzi che non ti so spiegare,ma non solo a me,a tutto di me. C'è glia come devo fare ho una dipendenza da S.A.R.A \n\n Sguardo che ti manda in tilt \n A facc comm si tost mamma mi❤️❤️ \n Ritmo che ti toglie il fiato \n Attrazione che non ti molla più",
      photos: []
   },
   19: {
