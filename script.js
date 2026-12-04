@@ -70,6 +70,7 @@ function getDayContent(dayNum) {
     letter: custom.letter || "Lettera in preparazione...",
     coupon: custom.coupon || "",
     photos: Array.isArray(custom.photos) ? custom.photos : [],
+    drivePhotos: Array.isArray(custom.drivePhotos) ? custom.drivePhotos : [],
     driveVideo: custom.driveVideo || "",
     youtubeVideo: custom.youtubeVideo || "",
     videoPath: `media/${dayNum}.mp4`,
@@ -177,7 +178,7 @@ function openDayModal(data, cardElement) {
   videoEl.onerror = () => videoEl.remove();
   mediaContainer.appendChild(videoEl);
 
-  // 4. Lista foto in data.photos oppure media/N.jpg
+  // 4. Lista foto locali in data.photos oppure media/N.jpg
   const photoList = data.photos.length > 0 ? data.photos : [data.photoPath];
   photoList.forEach((src, index) => {
     if (!src || String(src).trim() === "") return;
@@ -186,6 +187,17 @@ function openDayModal(data, cardElement) {
     imgEl.src = String(src).trim();
     imgEl.onerror = () => imgEl.remove();
     mediaContainer.appendChild(imgEl);
+  });
+
+  // 5. Foto da Google Drive in data.drivePhotos
+  data.drivePhotos.forEach((link, index) => {
+    const drivePhotoId = extractDriveFileId(link);
+    if (!drivePhotoId) return;
+    const driveImgEl = document.createElement("img");
+    driveImgEl.alt = `Foto Drive ${index + 1} del ${data.day} dicembre`;
+    driveImgEl.src = `https://drive.google.com/thumbnail?id=${drivePhotoId}&sz=w1600`;
+    driveImgEl.onerror = () => driveImgEl.remove();
+    mediaContainer.appendChild(driveImgEl);
   });
 
   if (!openedDays.includes(data.day)) {
@@ -220,3 +232,4 @@ document.addEventListener("keydown", (e) => {
 });
 
 renderCalendar();
+
