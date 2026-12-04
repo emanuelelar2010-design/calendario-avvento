@@ -3,7 +3,7 @@ const ADVENT_DAYS = {
     title: "Giorno 1 — Si parte!",
     letter: "Ventiquattro giorni per romperti le scatole anche appena ti svegli e per ricordarti di quanto sei speciale. \n\n Padrona so che alcune volte non riesco a mostrarti quanto tu sia importante per me e spero questo te lo faccia capire. \n\n Per oggi ti lascio qualche foto tua troppo carina bellina ❤️ " ,
     drivePhotos: [
-      "https://drive.google.com/file/d/ID_DEL_FILE/view?usp=sharing"
+      "https://drive.google.com/file/d/1jq8YCptzCEsBgxsmWqefwqDwK2FQAIf6/view?usp=drivesdk"
     ],
   },
   2: {
