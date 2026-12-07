@@ -73,8 +73,7 @@ const ADVENT_DAYS = {
   11: {
     title: "Giorno 11",
     youtubeVideo: "https://www.youtube.com/watch?v=rSiBJ4JRTv4&list=RDrSiBJ4JRTv4&start_radio=1",
-    letter: "Amore questa canzone serve a ricordarti che veramente come noi non sarà mai nessuno perché nessuno avrà la fortuna apparte me di averti e di ridere,piangere e divertirsi 😉 con una persona fantastica come te",
-    photos: []
+    letter: "Amore questa canzone serve a ricordarti che veramente come noi non sarà mai nessuno perché nessuno avrà la fortuna apparte me di averti e di ridere,piangere e divertirsi 😉 con una persona fantastica come te"
   },
   12: {
     title: "Giorno 12",
@@ -101,7 +100,9 @@ const ADVENT_DAYS = {
   15: {
     title: "Giorno 15",
     letter: "Buongiornissimo piccina bellissima. \n\n Amore io quando penso a te la prima cosa che penso è: \n Sguardo che incanta ogni istante, \n Emozioni che non ho mai provato, \n Istinto puro, dolcemente forte. \n Porti luce dove c'era ombra, \n Energia che fa battere il cuore, \n Riso che scioglie ogni pensiero, \n Forza gentile che mi tiene vicino, \n Eterno incanto nei tuoi gesti, \n Tenera anima che mi conquista, \n Tutte le cose belle hanno il tuo nome, \n Amore mio, davvero non ti cambierei mai. ",
-     photos: []
+     drivePhotos: [
+       "https://drive.google.com/file/d/14xD1knOhZSTJ-sXuNGOxM_3u9M2C6QH9/view?usp=drive_link"
+       ]
   },
   16: {
     title: "Giorno 16",
@@ -112,12 +113,16 @@ const ADVENT_DAYS = {
   17: {
     title: "Giorno 17",
     letter: "Amoreeeeeeeee buongiornooooooooo❤️❤️ \n\n Amoreeeeeee -8 ti rendi contoooo. Ora facciamo 2 anni insieme mi sto emozionando mentre ti sto scrivendo non ho parole. \n Noi,noi ,questo nostro legame se l'avessi immaginato non sarebbe stato così bello e non avrei mai immaginato una donna così (c'è veramente femmnnnnnnn),cazzimosa,caratterino e che ama sfottermi che mi fa impazzire perché lo adoro. \n Poi non ti sto a parlare di quei sorrisetti maliziosi mamma miiiiiiiiii❤️❤️. \n Noi:\n Niente c'è di più bello di \n Ogni passo insieme e di sentirsi \n Insostituibili",
-     photos: []
+     drivePhotos: [
+       "https://drive.google.com/file/d/1IEXwmw94X6iSxiTdZnqZf3AKEvGnKo94/view?usp=drive_link"
+       ]
   },
   18: {
     title: "Giorno 18",
     letter: "Diva buongiornissimo come hai dormito?? \n\n Amoreeeee ma quanto sei babyssimaaaaaaaaa buono Ve il cioccolatino, il 20 vedrai che avrai già ti spoilero è un buono 😅😅. Amoreeeee ma quanto sei babyssimaaaaaaaaa buono Ve il cioccolatino, il 21 vedrai che avrai già ti spoilero è un buono 😅😅. Amore posso dire che se prima ero dipendente dalla cioccolata e dai videogiochi adesso ho trovato un'altra droga tu ne sai qualcosa??ti do qualche indizio,questa droga basta che mi sfiora le labbra e m fa mpazzi che non ti so spiegare,ma non solo a me,a tutto di me. C'è glia come devo fare ho una dipendenza da S.A.R.A. Amoreeeee ma quanto sei babyssimaaaaaaaaa buono Ve il cioccolatino, il 21 vedrai che avrai già ti spoilero è un buono 😅😅. Amore posso dire che se prima ero dipendente dalla cioccolata e dai videogiochi adesso ho trovato un'altra droga tu ne sai qualcosa??ti do qualche indizio,questa droga basta che mi sfiora le labbra e m fa mpazzi che non ti so spiegare,ma non solo a me,a tutto di me. C'è glia come devo fare ho una dipendenza da S.A.R.A Amore posso dire che se prima ero dipendente dalla cioccolata e dai videogiochi adesso ho trovato un'altra droga tu ne sai qualcosa??ti do qualche indizio,questa droga basta che mi sfiora le labbra e m fa mpazzi che non ti so spiegare,ma non solo a me,a tutto di me. C'è glia come devo fare ho una dipendenza da S.A.R.A \n\n Sguardo che ti manda in tilt \n A facc comm si tost mamma mi❤️❤️ \n Ritmo che ti toglie il fiato \n Attrazione che non ti molla più",
-     photos: []
+     drivePhotos: [
+       "https://drive.google.com/file/d/1b4a605TfHuGWe_tsu_hTgXtgyXQbf8XA/view?usp=drive_link"
+       ]
   },
   19: {
     title: "Giorno 19",
@@ -129,12 +134,16 @@ const ADVENT_DAYS = {
     title: "Giorno 20",
     letter: "Amoreeeeeee -4, mamma mia non vedo l'ora. \n Ti amo. Ti amo. Ti amo. Ti amo. TI AMO.",
     coupon: "Buono per CIOCCOLATTNO \n\n Spendibile selezionando una settimana in cui il sottoscritto ti porterà un cioccolattino/caramella diversa così che il tuo pancino sarà soddisfatto 😋😋",
-    photos: []
+    drivePhotos: [
+      "https://drive.google.com/file/d/1SCTeW8fhqYBPKm28achNmnOF6srHOsSw/view?usp=drive_link"
+      ]
   },
   21: {
     title: "Giorno 21",
     letter: "Buongiorno bambola hai dormito bene (affermazione) \n\n -3 non ci credooooooooooooooooooo che bello❤️. \n Amoreeeee mamma mia quel sorriso ma come lo amo ma come lo amo mi fa sciogliere spero di farti sempre sorridere . Ma poi sei così stupendissima bassina piccolissimissimissimissimissimissimissimissima❤️❤️ ",
-    photos: []
+    drivePhotos: [
+      "https://drive.google.com/file/d/18D1mFusicsTU8oPRpE1ElDtqqSDwSjC0/view?usp=drive_link"
+      ]
   },
   22: {
     title: "Giorno 22",
@@ -146,12 +155,17 @@ const ADVENT_DAYS = {
     title: "Giorno 23",
     letter: "",
     coupon: "Buono verso la Vigilia 🎁",
-    photos: []
+    drivePhotos: [
+      "https://drive.google.com/file/d/1Jy4r-WqQSyk_yFmoTaTvE_roBih__KQI/view?usp=drive_link"
+      ]
   },
   24: {
     title: "La Vigilia di Natale ✨",
     letter: "Amoreeeeeeeeeeeee buon anniversariooooooooooooooo❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️ \n\n Buon anniversario e buona vigilia. Le cose belle te le scriverò su WhatsApp o le dirò dal vivo. \n Voglio solo dire che vabbè ormai sto piangendo grazie piccola avevo gli occhi un po' secchi 😜❤️ e che è una cosa così bella essere arrivati fino e qua . \n Ti amo ti amo e ti amerò sempre . IERI OGGI E DOMANI. \n\n Non indugio troppo che il resto te lo dirò quel giorno. ",
-     photos: []
+     drivePhotos: [
+       "https://drive.google.com/file/d/1oMqeMtxfHpYc2se_oZnZjMVfQcHP1elQ/view?usp=drive_link",
+       "https://drive.google.com/file/d/1yXlUC5Uya9FpZ6dNYyQD8raKu5t25gP2/view?usp=drive_link"
+       ]
   },
   25: {
     title: "Buon Natale ❤️",
