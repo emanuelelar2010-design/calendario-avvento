@@ -9,14 +9,14 @@ const urlParams = new URLSearchParams(window.location.search);
 const isPreviewMode = urlParams.get("preview") === "1";
 
 function getUnlockedMaxDay() {
-  if (isPreviewMode) return 25;
+  if (isPreviewMode) return 24;
 
   const now = new Date();
   const month = now.getMonth(); // Dicembre = 11
   const date = now.getDate();
 
   if (month === 11) {
-    return Math.min(date, 25);
+    return Math.min(date, 24);
   }
   return 0;
 }
@@ -82,7 +82,7 @@ function renderCalendar() {
   if (!grid) return;
   grid.innerHTML = "";
 
-  for (let dayNum = 1; dayNum <= 25; dayNum++) {
+  for (let dayNum = 1; dayNum <= 24; dayNum++) {
     const dayData = getDayContent(dayNum);
     const card = document.createElement("div");
     card.classList.add("day-card");
@@ -93,10 +93,6 @@ function renderCalendar() {
       card.classList.add("odd");
     } else {
       card.classList.add("even");
-    }
-
-    if (dayNum === 25) {
-      card.classList.add("day-25");
     }
 
     const isUnlocked = dayNum <= maxUnlockedDay;
@@ -232,4 +228,3 @@ document.addEventListener("keydown", (e) => {
 });
 
 renderCalendar();
-
