@@ -153,23 +153,16 @@ const ADVENT_DAYS = {
   },
   23: {
     title: "Giorno 23",
-    letter: "",
-    coupon: "Buono verso la Vigilia 🎁",
+    letter: "Amore -1 ancora non ci credo,ormai è molto vicino non vedo l'ora passi questo giorno così scoccano i due anni insieme. \n\n Ti do un altro indizio sul regalo:boom e pensa al nome di quelle goleador che adori. \n\n Amore ti amo ti amo ti amo ti amo che bello due anni insieme,segnateli che ne mancano ancora un po' al giorno in cui ti metto l'anello al dito. \n Per il resto oggi riposati e goditi la giornata che domani apri i miei regali siiiiiiiiiiiiiiiiiiiiiiiiiiii❤️❤️❤️❤️",
     drivePhotos: [
       "https://drive.google.com/file/d/1Jy4r-WqQSyk_yFmoTaTvE_roBih__KQI/view?usp=drive_link"
       ]
   },
   24: {
     title: "La Vigilia di Natale ✨",
-    letter: "Amoreeeeeeeeeeeee buon anniversariooooooooooooooo❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️ \n\n Buon anniversario e buona vigilia. Le cose belle te le scriverò su WhatsApp o le dirò dal vivo. \n Voglio solo dire che vabbè ormai sto piangendo grazie piccola avevo gli occhi un po' secchi 😜❤️ e che è una cosa così bella essere arrivati fino e qua . \n Ti amo ti amo e ti amerò sempre . IERI OGGI E DOMANI. \n\n Non indugio troppo che il resto te lo dirò quel giorno. ",
+    letter: "Amoreeeeeeeeeeeee buon anniversariooooooooooooooo❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️ \n\n Buon anniversario e buona vigilia. Le cose belle te le scriverò su WhatsApp o le dirò dal vivo. \n Voglio solo dire che vabbè ormai sto piangendo grazie piccola avevo gli occhi un po' secchi 😜❤️ e che è una cosa così bella essere arrivati fino e qua . \n Ti amo ti amo e ti amerò sempre . IERI OGGI E DOMANI. \n\n Non indugio troppo che il resto te lo dirò dal vivo. ",
      drivePhotos: [
        "https://drive.google.com/file/d/1oMqeMtxfHpYc2se_oZnZjMVfQcHP1elQ/view?usp=drive_link",
        "https://drive.google.com/file/d/1yXlUC5Uya9FpZ6dNYyQD8raKu5t25gP2/view?usp=drive_link"
        ]
-  },
-  25: {
-    title: "Buon Natale ❤️",
-    letter: "Scrivi qui la lettera del 25 dicembre...",
-     photos: []
   }
-};
