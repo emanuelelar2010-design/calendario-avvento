@@ -165,4 +165,5 @@ const ADVENT_DAYS = {
        "https://drive.google.com/file/d/1oMqeMtxfHpYc2se_oZnZjMVfQcHP1elQ/view?usp=drive_link",
        "https://drive.google.com/file/d/1yXlUC5Uya9FpZ6dNYyQD8raKu5t25gP2/view?usp=drive_link"
        ]
+    }
   };
